@@ -18,7 +18,7 @@ const Experience = () => {
       id: 1,
       degree: 'B.Tech. in Computer Engineering',
       institution: "SVKM's IOT, Dhule",
-      period: '2018 - 2022',
+      period: '2020 - 2024',
       description: 'Specialized in Computer Engineering with focus on software development, web technologies and programming fundamentals.',
       achievements: ['Strong foundation in programming and software development', 'Developed expertise in modern web technologies and frameworks']
     }

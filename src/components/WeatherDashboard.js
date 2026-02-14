@@ -367,7 +367,7 @@ const WeatherDashboard = () => {
       </main>
 
       <footer className="app-footer">
-        <p>Built with React.js by Kushal Kochar</p>
+        <p>Built with React.js by Neha Patil</p>
       </footer>
     </div>
   );

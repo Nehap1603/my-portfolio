@@ -20,7 +20,7 @@ const Projects = () => {
       image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80',
       technologies: ['React.js', 'JavaScript', 'Framer Motion', 'CSS3', 'HTML5'],
       category: 'frontend',
-      github: 'https://github.com/Kushal-Kochar/my-portfolio',
+      github: 'https://github.com/Nehap1603/my-portfolio',
       live: '#/',
       featured: false
     },
@@ -31,7 +31,7 @@ const Projects = () => {
       image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80',
       technologies: ['React.js', 'JavaScript', 'Local Storage', 'CSS3', 'HTML5'],
       category: 'frontend',
-      github: 'https://github.com/Kushal-Kochar/my-portfolio/tree/main/projects/task-manager',
+      github: 'https://github.com/Nehap1603/my-portfolio/tree/main/projects/task-manager',
       live: '#/projects/task-manager',
       featured: true
     },
@@ -42,42 +42,9 @@ const Projects = () => {
       image: 'https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80',
       technologies: ['React.js', 'JavaScript', 'Weather API', 'Geolocation', 'CSS3'],
       category: 'frontend',
-      github: 'https://github.com/Kushal-Kochar/my-portfolio/tree/main/projects/weather-dashboard',
+      github: 'https://github.com/Nehap1603/my-portfolio/tree/main/projects/weather-dashboard',
       live: '#/projects/weather-dashboard',
       featured: true
-    },
-    {
-      id: 4,
-      title: 'AI Chat Assistant',
-      description: 'Intelligent chatbot application with multiple AI integrations (Groq, OpenAI, Hugging Face). Features real-time conversations, different AI personalities, smart fallback responses, user authentication, conversation management, and professional UI/UX.',
-      image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80',
-      technologies: ['React.js', 'Groq API', 'OpenAI API', 'Hugging Face', 'Context API', 'Framer Motion', 'CSS3'],
-      category: 'fullstack',
-      github: 'https://github.com/Kushal-Kochar/ai-chat-assistant',
-      live: 'https://694a438279d1b9a365861b25--peppy-lily-d5f7d9.netlify.app/',
-      featured: true
-    },
-    {
-      id: 5,
-      title: 'Real-time Analytics Dashboard',
-      description: 'Comprehensive data visualization dashboard with live charts, metrics tracking, and interactive widgets. Features real-time data updates, customizable layouts, export functionality, and responsive design optimized for business intelligence.',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80',
-      technologies: ['React.js', 'D3.js', 'Chart.js', 'WebSocket', 'Node.js', 'MongoDB', 'Redis'],
-      category: 'fullstack',
-      github: 'https://github.com/Kushal-Kochar/analytics-dashboard',
-      live: 'https://kushal-analytics-dashboard.netlify.app',
-      featured: true
-    },
-    {
-      id: 6,
-      title: 'Modern E-commerce Platform',
-      description: 'Full-featured e-commerce application with shopping cart, secure checkout, user authentication, product management, order tracking, and payment integration. Built with modern React patterns and state management.',
-      image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80',
-      technologies: ['React.js', 'Redux', 'Stripe API', 'Node.js', 'Express', 'MongoDB', 'JWT'],
-      category: 'fullstack',
-      github: 'https://github.com/Kushal-Kochar/ecommerce-platform',
-      live: 'https://kushal-ecommerce.netlify.app',
-      featured: false
     }
   ];
 

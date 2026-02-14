@@ -31,7 +31,7 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
           >
-            Kushal Kochar
+            Neha Patil
           </motion.h1>
           
           <motion.h2 
@@ -84,7 +84,7 @@ const Hero = () => {
             transition={{ delay: 1.3, duration: 0.8 }}
           >
             <motion.a
-              href="https://github.com/Kushal-Kochar"
+              href="https://github.com/Nehap1603"
               target="_blank"
               rel="noopener noreferrer"
               className="social-link"
@@ -99,7 +99,7 @@ const Hero = () => {
             </motion.a>
             
             <motion.a
-              href="https://www.linkedin.com/in/kushal-kochar-158b99143"
+              href="https://www.linkedin.com/in/nehhh/"
               target="_blank"
               rel="noopener noreferrer"
               className="social-link"

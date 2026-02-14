@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
+import {SiDotnet } from 'react-icons/si';
 import { 
   FaHtml5, FaCss3Alt, FaJs, FaReact, FaNodeJs, FaPython, FaJava,
   FaAws, FaDocker, FaGitAlt, FaFigma 
@@ -32,7 +33,10 @@ const Skills = () => {
       skills: [
         { name: 'Node.js', icon: FaNodeJs, level: 75, color: '#339933' },
         { name: 'Java', icon: FaJava, level: 80, color: '#ED8B00' },
-        { name: 'Python', icon: FaPython, level: 78, color: '#3776AB' }
+        { name: '.NET', icon: SiDotnet, level: 75, color: '#512BD4' }
+
+        
+
       ]
     },
     {
@@ -45,8 +49,7 @@ const Skills = () => {
     {
       title: 'Frameworks & Libraries',
       skills: [
-        { name: 'Spring Boot', icon: FaJava, level: 78, color: '#6DB33F' },
-        { name: 'SAP Fiori', icon: FaReact, level: 70, color: '#0FAAFF' }
+        { name: 'Spring Boot', icon: FaJava, level: 78, color: '#6DB33F' }
       ]
     }
   ];
@@ -128,10 +131,9 @@ const Skills = () => {
               to expand my skill set.
             </p>
             <div className="learning-topics">
-              <span className="topic">TypeScript</span>
-              <span className="topic">Next.js</span>
+              <span className="topic">Python</span>
+              <span className="topic">C++</span>
               <span className="topic">Cloud Technologies</span>
-              <span className="topic">Advanced React Patterns</span>
             </div>
           </div>
         </motion.div>

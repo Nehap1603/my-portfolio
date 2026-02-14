@@ -31,7 +31,7 @@
     ]
   },
   "keywords": ["react", "task-manager", "productivity", "frontend"],
-  "author": "Kushal Kochar",
+  "author": "Neha Patil",
   "license": "MIT",
   "proxy": "http://localhost:8080"
 }

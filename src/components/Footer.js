@@ -23,7 +23,7 @@ const Footer = () => {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h3>Kushal Kochar</h3>
+            <h3>Neha Patil</h3>
             <p>
               Full Stack Developer passionate about creating exceptional digital experiences 
               and turning innovative ideas into reality through clean, efficient code.
@@ -58,7 +58,7 @@ const Footer = () => {
             <h4>Connect</h4>
             <div className="social-icons">
               <motion.a
-                href="https://github.com/Kushal-Kochar"
+                href="https://github.com/Nehap1603"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-link"
@@ -75,7 +75,7 @@ const Footer = () => {
               </motion.a>
               
               <motion.a
-                href="https://www.linkedin.com/in/kushal-kochar-158b99143"
+                href="https://www.linkedin.com/in/nehhh/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-link"
@@ -138,7 +138,7 @@ const Footer = () => {
           viewport={{ once: true }}
         >
           <div className="footer-bottom-content">
-            <p>&copy; {currentYear} Kushal Kochar. All rights reserved.</p>
+            <p>&copy; {currentYear} Neha Patil. All rights reserved.</p>
             <p>Built with ❤️ using React & Framer Motion</p>
           </div>
         </motion.div>

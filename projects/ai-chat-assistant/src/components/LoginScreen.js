@@ -278,7 +278,7 @@ const LoginScreen = ({ onLogin }) => {
           >
             <p>By continuing, you agree to have amazing conversations with AI!</p>
             <div className="footer-links">
-              <span>Created with ❤️ by Kushal Kochar</span>
+              <span>Created with ❤️ by Neha Patil</span>
             </div>
           </motion.div>
         </motion.div>

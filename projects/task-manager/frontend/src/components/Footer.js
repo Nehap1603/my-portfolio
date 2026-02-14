@@ -42,18 +42,18 @@ const Footer = () => {
           <div className="footer-section">
             <h4>Connect</h4>
             <div className="social-links">
-              <a href="https://github.com/Kushal-Kochar" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/Nehap1603" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-github"></i>
               </a>
-              <a href="https://linkedin.com/in/kushal-kochar-158b99143" target="_blank" rel="noopener noreferrer">
+              <a href="https://linkedin.com/in/neha-patil-15https://www.linkedin.com/in/nehhh/" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-linkedin"></i>
               </a>
-              <a href="mailto:kushalrkk19@gmail.com">
+              <a href="mailto:nehapatil0316@gmail.com">
                 <i className="fas fa-envelope"></i>
               </a>
             </div>
             <p className="developer-credit">
-              Built with ❤️ by <strong>Kushal Kochar</strong>
+              Built with ❤️ by <strong>Neha Patil</strong>
             </p>
           </div>
         </div>

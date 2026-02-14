@@ -59,41 +59,16 @@ const About = () => {
           >
             <h3>Passionate Software Development Engineer</h3>
             <p>
-              I'm a passionate Software Development Engineer based in Mumbai,
-              India, with a strong foundation in frontend development and modern
-              web technologies. My journey in software development started
-              during my Computer Engineering studies and has evolved into a deep
-              passion for creating scalable, user-friendly applications.
+              I’m a passionate Software Development Engineer based in Mumbai, India, with a strong foundation in frontend development and modern web technologies. With an academic background in Electrical Engineering, I developed a strong analytical mindset, and my interest in software development grew during my CDAC program, where I discovered a passion for building scalable, user-friendly applications.
             </p>
             <p>
-              Currently working at Jio Platforms Ltd., I specialize in React.js
-              development, creating reusable components and building dynamic
-              user interfaces. My experience includes working with modern tech
-              stacks including React.js, JavaScript, Java Spring Boot, and CI/CD
-              pipelines.
+              Currently, I am strengthening my skills through the CDAC program, gaining hands-on experience with technologies such as React.js, JavaScript, Java Spring Boot, and .NET. I focus on creating reusable components and building dynamic, responsive user interfaces through practical projects.
             </p>
             <p>
-              I believe in writing clean, maintainable code and optimizing
-              application performance. I'm passionate about translating UI/UX
-              designs into responsive, cross-platform interfaces and
-              continuously learning new technologies to deliver cutting-edge
-              solutions.
+              I believe in writing clean, maintainable code and optimizing application performance. I’m passionate about translating UI/UX designs into responsive, cross-platform interfaces and continuously learning new technologies to deliver efficient and modern software solutions.
             </p>
 
-            <div className="about-stats">
-              <div className="stat">
-                <span className="stat-number">3+</span>
-                <span className="stat-label">Years Experience</span>
-              </div>
-              <div className="stat">
-                <span className="stat-number">10+</span>
-                <span className="stat-label">Modules Developed</span>
-              </div>
-              <div className="stat">
-                <span className="stat-number">15-20%</span>
-                <span className="stat-label">Efficiency Boost</span>
-              </div>
-            </div>
+           
           </motion.div>
 
           <motion.div

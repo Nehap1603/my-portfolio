@@ -56,7 +56,7 @@ A modern, responsive task management application built with React.js frontend an
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Kushal-Kochar/task-manager.git
+   git clone https://github.com/Nehap1603/task-manager.git
    cd task-manager/frontend
    ```
 
@@ -245,11 +245,11 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) file for 
 
 ## 👤 Author
 
-**Kushal Kochar**
-- Portfolio: [kushal-kochar.dev](https://kushal-kochar.dev)
-- LinkedIn: [@kushal-kochar](https://linkedin.com/in/kushal-kochar-158b99143)
-- GitHub: [@Kushal-Kochar](https://github.com/Kushal-Kochar)
-- Email: kushalrkk19@gmail.com
+**Neha Patil**
+- Portfolio: [neha-patil.dev](https://neha-patil.dev)
+- LinkedIn: [@neha-patil](https://linkedin.com/in/neha-patil-15https://www.linkedin.com/in/nehhh/)
+- GitHub: [@neha-patil](https://github.com/Nehap1603)
+- Email: nehapatil0316@gmail.com
 
 ## 🙏 Acknowledgments
 
@@ -269,4 +269,4 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) file for 
 
 ---
 
-**Built with ❤️ by Kushal Kochar** - *Showcasing Full Stack Development Skills*
+**Built with ❤️ by Neha Patil** - *Showcasing Full Stack Development Skills*

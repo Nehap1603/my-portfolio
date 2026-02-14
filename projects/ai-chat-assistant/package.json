@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "AI-powered chat assistant with advanced features",
-  "author": "Kushal Kochar",
+  "author": "Neha Patil",
   "keywords": ["react", "ai", "chat", "assistant", "openai", "machine learning"],
   "dependencies": {
     "@testing-library/jest-dom": "^5.16.4",
@@ -32,7 +32,7 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
   },
-  "homepage": "https://kushal-kochar.github.io/ai-chat-assistant",
+  "homepage": "https://neha-patil.github.io/ai-chat-assistant",
   "eslintConfig": {
     "extends": [
       "react-app",

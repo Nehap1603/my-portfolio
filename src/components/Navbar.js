@@ -132,7 +132,7 @@ const Navbar = () => {
               e.preventDefault();
               scrollToSection('#home');
             }}>
-              Kushal Kochar
+              Neha Patil
             </a>
           </motion.div>
 
@@ -253,10 +253,10 @@ const Navbar = () => {
               </div>
 
               <div className="mobile-menu-footer">
-                <p>© 2024 Kushal Kochar</p>
+                <p>© 2024 Neha Patil</p>
                 <div className="mobile-social-links">
                   <motion.a
-                    href="https://github.com/Kushal-Kochar"
+                    href="https://github.com/Nehap1603"
                     target="_blank"
                     rel="noopener noreferrer"
                     whileHover={{ scale: 1.2 }}
@@ -266,7 +266,7 @@ const Navbar = () => {
                     <i className="fab fa-github"></i>
                   </motion.a>
                   <motion.a
-                    href="https://www.linkedin.com/in/kushal-kochar-158b99143"
+                    href="https://www.linkedin.com/in/nehhh/"
                     target="_blank"
                     rel="noopener noreferrer"
                     whileHover={{ scale: 1.2 }}

@@ -43,7 +43,7 @@ const Contact = () => {
         message: formData.message,
       };
 
-      console.log('Sending email via Formspree to kushjainjk45@gmail.com:', submissionData);
+      console.log('Sending email via Formspree to nehapatil0316@gmail.com:', submissionData);
 
       // Send email using Formspree
       const response = await fetch(formspreeEndpoint, {
@@ -162,8 +162,8 @@ const Contact = () => {
                 </div>
                 <div className="contact-text">
                   <h4>Email</h4>
-                  <a href="mailto:kushalrkk19@gmail.com">
-                    kushalrkk19@gmail.com
+                  <a href="mailto:nehapatil0316@gmail.com">
+                    nehapatil0316@gmail.com
                   </a>
                 </div>
               </motion.div>
@@ -179,7 +179,7 @@ const Contact = () => {
                 </div>
                 <div className="contact-text">
                   <h4>Phone</h4>
-                  <a href="tel:+917972994540">+91 7972994540</a>
+                  <a href="tel:+917972994540">+91 9284901349</a>
                 </div>
               </motion.div>
 
@@ -203,7 +203,7 @@ const Contact = () => {
               <h4>Follow Me</h4>
               <div className="social-icons">
                 <motion.a
-                  href="https://www.linkedin.com/in/kushal-kochar-158b99143"
+                  href="https://www.linkedin.com/in/nehhh/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="social-link"
@@ -219,7 +219,7 @@ const Contact = () => {
                 </motion.a>
 
                 <motion.a
-                  href="https://github.com/Kushal-Kochar"
+                  href="https://github.com/Nehap1603"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="social-link"
@@ -234,21 +234,7 @@ const Contact = () => {
                   <span className="sr-only">GitHub</span>
                 </motion.a>
 
-                <motion.a
-                  href="https://twitter.com/kushalkochar"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="social-link"
-                  style={{ backgroundColor: "#1DA1F2" }}
-                  whileHover={{ scale: 1.1, y: -5 }}
-                  whileTap={{ scale: 0.9 }}
-                  initial={{ opacity: 0, scale: 0 }}
-                  animate={inView ? { opacity: 1, scale: 1 } : {}}
-                  transition={{ duration: 0.5, delay: 1.0 }}
-                >
-                  <i className="fab fa-twitter"></i>
-                  <span className="sr-only">Twitter</span>
-                </motion.a>
+               
               </div>
             </div>
           </motion.div>
@@ -344,7 +330,7 @@ const Contact = () => {
                     </p>
                   ) : (
                     <p>
-                      ❌ Something went wrong. Please try again or contact me directly at kushjainjk45@gmail.com
+                      ❌ Something went wrong. Please try again or contact me directly at 	nehapatil0316@gmail.com
                     </p>
                   )}
                 </motion.div>
@@ -371,7 +357,7 @@ const Contact = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               onClick={() =>
-                window.open("mailto:kushalrkk19@gmail.com", "_blank")
+                window.open("mailto:nehapatil0316@gmail.com", "_blank")
               }
             >
               Send Email
@@ -382,7 +368,7 @@ const Contact = () => {
               whileTap={{ scale: 0.95 }}
               onClick={() =>
                 window.open(
-                  "https://www.linkedin.com/in/kushal-kochar-158b99143",
+                  "https://www.linkedin.com/in/nehhh/",
                   "_blank"
                 )
               }

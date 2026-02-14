@@ -1,4 +1,4 @@
-# 🚀 Kushal Kochar - Software Development Engineer Portfolio
+# 🚀 Neha Patil - Software Development Engineer Portfolio
 
 A modern, responsive portfolio website built with React.js showcasing my skills as a Software Development Engineer at Jio Platforms Ltd. Features fully functional projects, real-time integrations, and professional contact system.
 
@@ -57,7 +57,7 @@ A modern, responsive portfolio website built with React.js showcasing my skills 
 Update the following files with your information:
 
 #### Hero Section (`src/components/Hero.js`)
-- Change name from "Kushal Kochar" to your name
+- Change name from "Neha Patil" to your name
 - Update the greeting and description
 - Modify social media links (GitHub, LinkedIn, Twitter)
 
